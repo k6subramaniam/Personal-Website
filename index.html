@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kumar Subramaniam | Portfolio</title>
+    <meta
+      name="description"
+      content="Modern portfolio website for Kumar Subramaniam with projects, experience, and contact details."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#home">Kumar Subramaniam</a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+          <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">🌓</button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home" class="container">
+      <section class="hero card">
+        <div class="hero-content">
+          <p class="eyebrow">Software Engineer</p>
+          <h1 id="heroName">Kumar Subramaniam</h1>
+          <p id="heroHeadline" class="lead"></p>
+          <div class="cta-row">
+            <a id="linkedinBtn" class="btn" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a id="githubBtn" class="btn btn-secondary" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+        </div>
+        <div class="hero-photo-wrap">
+          <img
+            id="profilePhoto"
+            class="profile-photo"
+            src="./profile-photo.jpg"
+            alt="Profile photo of Kumar Subramaniam"
+            loading="eager"
+          />
+        </div>
+      </section>
+
+      <section id="about" class="card">
+        <h2>About</h2>
+        <p id="aboutText"></p>
+        <ul id="quickFacts" class="fact-list"></ul>
+      </section>
+
+      <section id="experience" class="card">
+        <h2>Experience</h2>
+        <div id="experienceList" class="timeline"></div>
+      </section>
+
+      <section id="projects" class="card">
+        <h2>Featured Projects</h2>
+        <p class="muted">Automatically loaded from GitHub when available.</p>
+        <div id="projectsGrid" class="project-grid"></div>
+      </section>
+
+      <section id="skills" class="card">
+        <h2>Skills</h2>
+        <div id="skillsWrap" class="skills-wrap"></div>
+      </section>
+
+      <section id="contact" class="card">
+        <h2>Contact</h2>
+        <p>Open to collaboration and impactful engineering opportunities.</p>
+        <div class="cta-row">
+          <a id="contactLinkedIn" class="btn" target="_blank" rel="noreferrer">Message on LinkedIn</a>
+          <a id="contactGitHub" class="btn btn-secondary" target="_blank" rel="noreferrer">View GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="container footer">
+      <small>© <span id="year"></span> Kumar Subramaniam. Built with AI assistance.</small>
+    </footer>
+
+    <script src="./profile-data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
